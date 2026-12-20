@@ -1,0 +1,14 @@
+interface:
+  display_name: Reference-to-3D Studio
+  short_description: Build and check 3D meshes from character and object views
+  default_prompt: Use $reference-to-3d-studio to reconstruct a 3D model from my references,
+    check it from multiple angles, and export a color GLB.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: false

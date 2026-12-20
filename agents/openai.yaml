@@ -1,0 +1,7 @@
+interface:
+  display_name: "CPU3D Temporary Skill 2"
+  short_description: "Practical prompt-to-3D and local artistic modeling"
+  default_prompt: "Use $cpu3d-temporary-skill-2 to turn my original concept or references into a usable real 3D model."
+
+policy:
+  allow_implicit_invocation: false
